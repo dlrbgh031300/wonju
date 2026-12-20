@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/s/:id",
+      "destination": "/?utm_source=daangn&utm_medium=bizprofile&utm_campaign=post:id",
+      "permanent": false
+    }
+  ]
+}
